@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+
+<html lang="uk">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Моніторинг неба України</title>
+
+<style>
+
+* { box-sizing: border-box; }
+
+body {
+
+  margin: 0;
+
+  background: #080d16;
+
+  color: white;
+
+  font-family: Arial, sans-serif;
+
+  text-align: center;
+
+}
+
+header {
+
+  padding: 30px 15px;
+
+  background: #111c2c;
+
+  border-bottom: 2px solid #1e8cff;
+
+}
+
+h1 {
+
+  font-size: 25px;
+
+  color: #42a5ff;
+
+  margin: 8px 0;
+
+}
+
+.subtitle { color: #aab8ca; }
+
+.radar {
+
+  width: 190px;
+
+  height: 190px;
+
+  margin: 35px auto;
+
+  border: 2px solid #20d68b;
+
+  border-radius: 50%;
+
+  background:
+
+    linear-gradient(90deg, transparent 49%, #20d68b55 50%, transparent 51%),
+
+    linear-gradient(transparent 49%, #20d68b55 50%, transparent 51%),
+
+    repeating-radial-gradient(circle, transparent 0 28px, #20d68b55 29px 30px);
+
+  position: relative;
+
+  overflow: hidden;
+
+}
+
+.radar:after {
+
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  background: conic-gradient(from 0deg, transparent 75%, #20d68b88);
+
+  animation: spin 4s linear infinite;
+
+  border-radius: 50%;
+
+}
+
+@keyframes spin {
+
+  to { transform: rotate(360deg); }
+
+}
+
+.panel {
+
+  margin: 18px;
+
+  padding: 20px;
+
+  background: #111c2c;
+
+  border: 1px solid #263b55;
+
+  border-radius: 15px;
+
+}
+
+.status {
+
+  display: flex;
+
+  justify-content: center;
+
+  gap: 12px;
+
+  flex-wrap: wrap;
+
+}
+
+.indicator {
+
+  padding: 12px 17px;
+
+  border-radius: 10px;
+
+  background: #202b3c;
+
+}
+
+.yellow { color: #ffd447; }
+
+.red { color: #ff5151; }
+
+button {
+
+  background: #087be5;
+
+  color: white;
+
+  border: 0;
+
+  border-radius: 12px;
+
+  padding: 16px 24px;
+
+  font-size: 17px;
+
+  font-weight: bold;
+
+  margin-top: 15px;
+
+}
+
+.note {
+
+  color: #9eacbf;
+
+  font-size: 13px;
+
+  line-height: 1.5;
+
+}
+
+footer {
+
+  padding: 25px;
+
+  color: #8291a5;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+  <div>🇺🇦</div>
+
+  <h1>МОНІТОРИНГ НЕБА УКРАЇНИ</h1>
+
+  <div class="subtitle">Інформаційний простір повітряної безпеки</div>
+
+</header>
+
+<div class="radar"></div>
+
+<div class="panel">
+
+  <h2>📡 РАДАРНИЙ ЦЕНТР</h2>
+
+  <p>Інформаційна панель моніторингу</p>
+
+  <div class="status">
+
+    <div class="indicator yellow">🟡 ДРОНОВА ЗАГРОЗА</div>
+
+    <div class="indicator red">🔴 РАКЕТНА ЗАГРОЗА</div>
+
+  </div>
+
+  <p class="note">
+
+    Індикатори є умовними позначеннями,
+
+    вони не показують поточну обстановку.
+
+  </p>
+
+</div>
+
+<div class="panel">
+
+  <h2>🗺️ ОФІЦІЙНА КАРТА ТРИВОГ</h2>
+
+  <p>Переглядай актуальну інформацію з офіційного джерела.</p>
+
+  <button onclick="window.open('https://map.ukrainealarm.com/','_blank')">
+
+    ВІДКРИТИ КАРТУ УКРАЇНИ
+
+  </button>
+
+</div>
+
+<footer>
+
+  🇺🇦 Моніторинг неба України
+
+  <p>Перевіряйте повідомлення офіційних джерел.</p>
+
+</footer>
+
+</body>
+
+</html>
